@@ -69,6 +69,38 @@ Copy `skills/cross-agent-handoff/SKILL.md` into the chat at the start of a proje
 5. Never write a secret value into `HANDOFF.md`. Environment variable and credential names only.
 6. Omit any section with no real content.
 
+## راهنمای فارسی
+
+این اسکیل کار را بین ایجنت‌های مختلف ادامه می‌دهد — Muse ،ChatGPT ،Claude ،Gemini ،Claude Code ،Codex — با یک فایل مشترک `HANDOFF.md` که هر ایجنت اول آن را می‌خواند و آخر آن را آپدیت می‌کند. بدون MCP، بدون سرور و بدون اکانت مشترک.
+
+### نصب به فارسی
+
+برای Claude Code و Codex و بقیه ایجنت‌های ترمینالی، با یک دستور نصب می‌شود:
+
+```bash
+npx skills add WAI490/cross-agent-handoff --skill cross-agent-handoff
+```
+
+برای ChatGPT و Claude وب نصب لازم نیست: متن فایل `skills/cross-agent-handoff/SKILL.md` را در ابتدای پروژه در چت بفرست، یا آن را در Project Instructions بچسبان.
+
+برای Muse هم نصب لازم نیست: اسکیل از قبل به اسم `cross_agent_handoff` نصب شده است.
+
+### استفاده به فارسی
+
+**وقتی با یک ایجنت جدید شروع می‌کنی، این متن را همراه فایل `HANDOFF.md` بفرست:**
+
+> اول فایل HANDOFF.md را کامل بخوان. بعد در ۳ خط بگو: کجای کاریم، چی انجام شده، قدم بعدی چیست. بعد از قسمت Next steps ادامه بده — کارهای انجام‌شده را تکرار نکن و چیزی را که قبلاً تصمیم گرفته شده حدس نزن. اگر چیزی در فایل نامشخص بود، قبل از شروع بپرس.
+
+**قبل از اینکه ایجنت تمام کند، این متن را بفرست:**
+
+> قبل از تمام کردن، فایل HANDOFF.md را آپدیت کن: کارهای تمام‌شده را از Next steps به Done so far ببر، Next steps را به‌ترتیب آپدیت کن، تصمیم‌های جدید را به Decisions made اضافه کن، و یک ورودی جدید بالای Session log با تاریخ امروز، کاری که کردی و کاری که ایجنت بعدی باید بکند اضافه کن. فایل کامل آپدیت‌شده را بهم بده.
+
+### سه قانون طلایی
+
+1. هیچ ایجنتی بدون خواندن `HANDOFF.md` شروع نمی‌کند.
+2. هیچ ایجنتی بدون آپدیت کردن `HANDOFF.md` تمام نمی‌کند.
+3. اگر دو ایجنت حرف متفاوت زدند، حرف `HANDOFF.md` درست است، نه حافظه چت.
+
 ## Files
 
 ```
