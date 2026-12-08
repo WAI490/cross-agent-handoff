@@ -1,0 +1,5 @@
+name: cross_agent_handoff
+title: Cross-Agent Handoff
+description: Continue work across different AI agents like ChatGPT, Claude and Muse with one shared HANDOFF.md file that every agent reads first and updates last.
+category: Work and knowledge
+include_in_prompt: false
